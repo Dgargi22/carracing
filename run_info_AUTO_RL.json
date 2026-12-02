@@ -1,9 +1,9 @@
 {
  "method": "AUTO+RL",
- "seed": 42,
+ "seed": 123,
  "pretraining_env_steps": 80000,
  "rl_env_steps": 6438912,
  "total_training_env_steps": 6518912,
- "evaluation_env_steps": 9410,
+ "evaluation_env_steps": 9181,
  "completed": true
 }

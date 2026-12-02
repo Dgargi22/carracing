@@ -1,6 +1,6 @@
 {
  "method": "PPO",
- "seed": 42,
+ "seed": 123,
  "pretraining_env_steps": 0,
  "rl_env_steps": 6504448,
  "total_training_env_steps": 6504448,
