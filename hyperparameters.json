@@ -1,5 +1,5 @@
 {
- "seed": 2024,
+ "seed": 42,
  "env": "CarRacing-v3",
  "obs": "64x64 RGB, 4 stacked frames (12 channels)",
  "n_envs": 8,
@@ -43,7 +43,7 @@
   "clip_range": 0.2,
   "max_grad_norm": 0.5,
   "vf_coef": 0.5,
-  "seed": 2024,
+  "seed": 42,
   "verbose": 0
  },
  "ppo_mlp_policy_for_AUTO_and_CURL_methods": {
@@ -57,7 +57,7 @@
   "clip_range": 0.15,
   "max_grad_norm": 0.3,
   "vf_coef": 0.7,
-  "seed": 2024,
+  "seed": 42,
   "verbose": 0
  },
  "rollout_length_per_update": {

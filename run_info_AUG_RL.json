@@ -1,6 +1,6 @@
 {
  "method": "AUG+RL",
- "seed": 2024,
+ "seed": 42,
  "pretraining_env_steps": 0,
  "rl_env_steps": 6504448,
  "total_training_env_steps": 6504448,
